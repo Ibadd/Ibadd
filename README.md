@@ -56,8 +56,5 @@
 
 ### Let's Connect
 
-Open to remote **AI Evaluation**, **Data Annotation QA**, and **Software / Web QA** opportunities — or just chatting about side projects.
-
-- 🌐 Portfolio: [portofolio-seven-jet-65.vercel.app](https://portofolio-seven-jet-65.vercel.app)
+- 🌐 Portfolio: [portofolio-seven-jet-65.vercel.app](https://www.muhammaditsfan.my.id/)
 - 💼 LinkedIn: [linkedin.com/in/muhammaditsfan](https://www.linkedin.com/in/muhammaditsfan)
-- ✉️ Email: [muhammaditsfan@gmail.com](mailto:muhammaditsfan@gmail.com)
