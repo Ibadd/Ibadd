@@ -6,7 +6,7 @@
 
 *Building things I probably don't need (yet) — from practical web apps to AI & data experiments.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-seven-jet-65.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://www.muhammaditsfan.my.id/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammaditsfan)
 [![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammaditsfan@gmail.com)
 
