@@ -56,5 +56,5 @@
 
 ### Let's Connect
 
-- 🌐 Portfolio: [portofolio-seven-jet-65.vercel.app](https://www.muhammaditsfan.my.id/)
+- 🌐 Portfolio: [muhammaditsfan.my.id/](https://www.muhammaditsfan.my.id/)
 - 💼 LinkedIn: [linkedin.com/in/muhammaditsfan](https://www.linkedin.com/in/muhammaditsfan)
